@@ -30,7 +30,7 @@ jobs:
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
         run: |
           cd ./google_scholar_crawler
-          if timeout 600 python3 main.py; then
+          if timeout 180 python3 main.py; then
             echo "updated=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
